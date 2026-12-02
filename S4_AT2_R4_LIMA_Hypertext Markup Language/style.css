@@ -1,0 +1,431 @@
+
+/* ==========================================
+PIXELGEAR ESPORTS STORE
+Identidade: Gamer / Futurista / Neon
+========================================== */
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #f5f5f5;
+    background:
+        radial-gradient(ellipse at 50% 0%, #10243a 0%, transparent 45%),
+        #080b12;
+    line-height: 1.6;
+}
+
+.conteudo {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* ==========================================
+TELA INICIAL
+========================================== */
+
+#inicio > h1:first-child {
+    position: relative;
+    margin-top: 35px;
+    margin-bottom: 5px;
+    padding-top: 100px;
+
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 900;
+    letter-spacing: 5px;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 0 10px #30c1ff,
+        0 0 30px #087bb5,
+        0 0 60px #0077ff;
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(0, 119, 255, 0.15),
+        transparent 70%
+    );
+
+    animation: aparecer 1s ease;
+}
+
+#inicio > h1:first-child::after {
+    content: "GAMING • HARDWARE • PERFORMANCE";
+
+    display: block;
+    margin-top: 25px;
+
+    font-size: 0.85rem;
+    letter-spacing: 5px;
+    font-weight: 500;
+
+    color: #8baac0;
+    text-shadow: none;
+}
+
+#inicio > h2:nth-of-type(1) {
+    position: relative;
+
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: 8px;
+
+    color: #30c1ff;
+
+    text-shadow:
+        0 0 10px #30c1ff,
+        0 0 25px #0077ff;
+
+    margin-top: 20px;
+    margin-bottom: 40px;
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(0, 119, 255, 0.15),
+        transparent 70%
+    );
+
+    filter: drop-shadow(0 0 15px #0077ff50);
+
+    animation: aparecer 1.4s ease;
+}
+
+#inicio > hr:first-of-type {
+    height: 3px;
+    width: 65%;
+    margin: 0 auto 65px;
+
+    border: none;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #0077ff,
+        #30c1ff,
+        #0077ff,
+        transparent
+    );
+
+    box-shadow: 0 0 15px #30c1ff;
+}
+
+/* ==========================================
+ANIMAÇÕES
+========================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* ==========================================
+TÍTULOS E TEXTOS
+========================================== */
+
+h1, h2 {
+    color: #30c1ff;
+    text-shadow: 0 0 12px rgba(48, 193, 255, 0.35);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+section {
+    margin: 35px 0;
+}
+
+section p {
+    color: #c5ceda;
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 25px;
+    color: #c5ceda;
+}
+
+li {
+    margin: 10px 0;
+}
+
+/* ==========================================
+PRODUTOS
+========================================== */
+
+section-produtos {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(260px, 1fr)
+    );
+
+    gap: 25px;
+    margin: 30px 0;
+}
+
+section-produtos > h1 {
+    grid-column: 1 / -1;
+}
+
+section-produtos > div {
+    background: linear-gradient(
+        145deg,
+        #151e2d,
+        #0d121c
+    );
+
+    border: 1px solid #1e4561;
+    border-radius: 15px;
+
+    padding: 22px;
+    text-align: center;
+
+    transition: 0.3s ease;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+section-produtos > div:hover {
+    transform: translateY(-8px);
+    border-color: #30c1ff;
+
+    box-shadow:
+        0 0 22px rgba(48, 193, 255, 0.25);
+}
+
+section-produtos img {
+    width: 100%;
+    max-width: 280px;
+    height: 220px;
+
+    object-fit: contain;
+
+    margin: 15px 0;
+    transition: 0.3s ease;
+}
+
+section-produtos > div:hover img {
+    transform: scale(1.05);
+}
+
+section-produtos h2 {
+    font-size: 1.15rem;
+    min-height: 55px;
+}
+
+/* PREÇOS */
+
+.preco {
+    display: inline-block;
+
+    color: #00e676;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    margin-top: 10px;
+
+    text-shadow:
+        0 0 10px rgba(0, 230, 118, 0.3);
+}
+
+/* ==========================================
+TABELA DE PRODUTOS
+========================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    background: #111a27;
+    border-radius: 10px;
+    overflow: hidden;
+
+    margin: 25px 0;
+
+    box-shadow:
+        0 0 15px rgba(48, 193, 255, 0.1);
+}
+
+th {
+    background: #087bb5;
+    color: white;
+    padding: 16px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+
+    border-bottom: 1px solid #25394b;
+    color: #dce8f2;
+}
+
+tbody tr {
+    transition: 0.3s;
+}
+
+tbody tr:hover {
+    background: #1a2b3d;
+}
+
+/* ==========================================
+NOVIDADES
+========================================== */
+
+section-novidades {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(250px, 1fr)
+    );
+
+    gap: 20px;
+}
+
+section-novidades > h1 {
+    grid-column: 1 / -1;
+}
+
+.novidade {
+    background: #111a27;
+
+    border-left: 4px solid #30c1ff;
+    border-radius: 8px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+}
+
+.novidade:hover {
+    background: #172638;
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(48, 193, 255, 0.15);
+}
+
+.novidade h2 {
+    font-size: 1.2rem;
+}
+
+.novidade p {
+    color: #c5ceda;
+}
+
+/* ==========================================
+INSTAGRAM
+========================================== */
+
+a[href*="instagram"] {
+    display: inline-block;
+
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    );
+
+    color: white;
+
+    padding: 13px 30px;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 15px rgba(214, 41, 118, 0.2);
+}
+
+a[href*="instagram"]:hover {
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 25px rgba(214, 41, 118, 0.5);
+}
+
+/* ==========================================
+RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .conteudo {
+        width: 94%;
+    }
+
+    #inicio > h1:first-child {
+        padding-top: 65px;
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+
+    #inicio > h1:first-child::after {
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+    }
+
+    #inicio > h2:nth-of-type(1) {
+        font-size: 1.5rem;
+        letter-spacing: 3px;
+    }
+
+    section-produtos {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 0.8rem;
+    }
+
+    th, td {
+        padding: 9px 5px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    #inicio > h1:first-child {
+        font-size: 2rem;
+    }
+
+    #inicio > h2:nth-of-type(1) {
+        font-size: 1.2rem;
+    }
+
+}
